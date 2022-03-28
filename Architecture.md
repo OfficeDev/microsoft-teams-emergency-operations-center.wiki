@@ -2,4 +2,4 @@ Microsoft Teams Emergency Operations Center (TEOC) is built using TeamsFx and Re
 
 Below is the high-level architecture of the various components involved in this application,
 
-![TEOC Screen](./Images/Architecture.png)  
+![TEOC Screen](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Architecture.png)  
