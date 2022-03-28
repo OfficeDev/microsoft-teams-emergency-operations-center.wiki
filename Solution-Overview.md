@@ -13,15 +13,15 @@
 
 1. When the app is launched for the first time, it will show a login button to the users as below -
 
-    ![TEOC Login Page](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/LoginPage.png)
+    ![TEOC Login Page](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/LoginPage.png)
 
 2. On click of "Login" button, a pop up will open which will list all the required permissions that the app needs. If you're an IT admin, you can check the checkbox for "Consent on behalf of your organization" to grant the permissions for all users.
 
-    ![TEOC App Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/AppPermissisons.png)
+    ![TEOC App Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AppPermissisons.png)
 
 3. Once you accept the permissions, app will load, and "Dashboard" will appear.
 
-    ![TEOC Landing Page](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/LandingPageNoIncident.png)
+    ![TEOC Landing Page](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/LandingPageNoIncident.png)
 
 ## Incident Details Dashboard
 
@@ -32,7 +32,7 @@
 5. Users can click on **Edit** button to edit an existing incident.
 6. Users can click on Incident Number to navigate to the Teams channel associated with that incident.
 
-    ![TEOC Dashboard](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/Dashboard.png)
+    ![TEOC Dashboard](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Dashboard.png)
 
 7. On top right corner of the ribbon, there are 3 icons - "More Info", "Support", and "Feedback".
    1. More Info - Provides more details about the app such as version number, git hub links for latest version of app and Wiki links.
@@ -43,15 +43,15 @@
 
 1. From dashboard, on click of "Create New Incident" button the user will be redirected to create new incident form where user can add details and create an incident.
 
-    ![TEOC Create New Incident Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/CreateIncidentButton.png)
+    ![TEOC Create New Incident Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/CreateIncidentButton.png)
 
 2. All the fields mentioned in the section "Incident Form Details" are mandatory to create in incident.
 
-    ![TEOC Create New Incident Form](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/CreateIncidentForm1.png)
+    ![TEOC Create New Incident Form](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/CreateIncidentForm1.png)
 
 3. "Role Assignment" is an optional section to add users to the incident in additional roles.
 
-    ![TEOC Role Assignment](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/RoleAssignment.png)
+    ![TEOC Role Assignment](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/RoleAssignment.png)
 
 4. From Assign Additional Roles dropdown, user will be able to select roles which are present by default in the system and user will be able to add users who will be performing that role in the incident. 
 
@@ -61,7 +61,7 @@
 
 6. A new role can be added by selecting "New Role" option from the "Assign Additional Roles" dropdown, providing "Role Name" and clicking on "Create Role" button.
 
-    ![TEOC Add New Role](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/CreateNewRole.PNG)
+    ![TEOC Add New Role](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/CreateNewRole.PNG)
 
 7. On click of "Create New Incident", incident will be created, and user will be redirected to dashboard where newly added incident and details will be present. 
 
@@ -76,9 +76,9 @@
 
 1. From Dashboard, on click of "Edit" button for an incident, the user will be redirected to Edit Incident form where they will be able to modify details of the incident. All the fields except "Incident Type" and "Start Date & Time" are editable.
 
-    ![TEOC Edit Form](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/EditForm1.png)
+    ![TEOC Edit Form](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/EditForm1.png)
 
-    ![TEOC Edit Form_Roles](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/EditForm2.png)
+    ![TEOC Edit Form_Roles](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/EditForm2.png)
 
 2. Below points to note while updating the incident,
     * If the Incident commander is updated, old incident commander is removed from the team and the tag as well.
@@ -92,18 +92,18 @@
     * Navigate to the team and go to "Assessment" Channel.
     * Click on "Ground Assessment" tab.    
     
-    ![TEOC Ground Assessments](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/AssestmentTab.png)
+    ![TEOC Ground Assessments](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AssestmentTab.png)
 
 3. When you click on ellipses you will find an option to "Open in SharePoint".
 
-    ![TEOC Open In SharePoint](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/OpenInSharePoint.png)
+    ![TEOC Open In SharePoint](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/OpenInSharePoint.png)
 
 4. User will be navigated to SharePoint site. From Left navigation users can navigate to "Pages" Library.
 
 5. If user want to share the content already present in any of the page, user can simply select the page and select **Notify to Teams Group** as below.
 
-    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/NotifyToTeams.png)
+    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/NotifyToTeams.png)
 
 6. Once notified to teams group, user will be able to view the content in "Announcements" Channel.
 
-    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/Announcement.png)
+    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Announcement.png)
