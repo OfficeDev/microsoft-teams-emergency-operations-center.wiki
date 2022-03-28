@@ -38,25 +38,25 @@ You need to first create a new Azure AD Application to secure API permissions. R
     - **Supported account types**: Select "Accounts in single organizational directory"
     - Leave the "Redirect URI" field blank for now.
 
-    ![Azure AD app registration page](images/App_Registration_1.png)
+    ![Azure AD app registration page](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Registration_1.png)
 
 1. Click **Register** to complete the registration.
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) Id and Tenant Id**; we will need it later. 
 
-    ![Azure AD app overview page](images/App_Registration_Overview.png)
+    ![Azure AD app overview page](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Registration_Overview.png)
 
 1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and choose when the secret needs to expire (recommended is 12 months) and click "Add".
 
 1. Once the client secret is created, copy its **Value** only; we will need it later. Once you leave this page, you may not be able to copy it again.
 
-    ![Azure AD app secret](images/App_Secret.png)
+    ![Azure AD app secret](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Secret.png)
 
 1. You're done with app registration and client secrets for now. This provides the groundwork for our next steps. Please ensure you have the values ready for Application Id, Tenant Id, Client Secret Value.
 
 ## 2. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
 
-    [![Deploy to Azure](images/DeployButton.png)](https%3A%2F%2Fportal.azure.com%2F%23create%2FMicrosoft.Template%2Furi%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-emergency-operations-center%2Fmain%2FDeployment%2Fazuredeploy.json)
+    [![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/DeployButton.png)](https%3A%2F%2Fportal.azure.com%2F%23create%2FMicrosoft.Template%2Furi%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-emergency-operations-center%2Fmain%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
@@ -82,7 +82,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
 
 1. Other fields have pre-populated default values, do not change it unless you want it to be customized depending on the need.
 
-    ![Azure App Deploy](images/App_Deploy.png)
+    ![Azure App Deploy](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Deploy.png)
 
 1. Click on **Review+Create**. Post successful validation clicks on Create. The deployment will take around 30 to 40 Minutes. Please wait for the deployment to be completed and then proceed with the below steps. 
 
@@ -104,7 +104,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
 
     1. Click **Save** to commit your changes.
 
-        ![Azure Authentication](images/Setup_Authentication.png)
+        ![Azure Authentication](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Setup_Authentication.png)
 
     1. Back under **Manage**, click on **Expose an API**.
 
@@ -120,7 +120,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
 
     1. Click **Add scope** to commit your changes.
 
-        ![API Add Scope](images/Add_Scope.png)
+        ![API Add Scope](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Add_Scope.png)
 
     1. Click **Add a client application**, under **Authorized client applications**. In the flyout that appears, enter the following values:
         * **Client ID**: `5e3ce6c0-2b1f-4285-8d4b-75ee78787346` (_Teams WebApp Client Id_)
@@ -138,7 +138,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
 
     1. After this step you should have **6** client applications listed under **Authorized client applications**.
 
-        ![Authorized Apps](images/Authorized_Client_Apps.png)
+        ![Authorized Apps](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Authorized_Client_Apps.png)
 
 1. Back under **Manage**, click on **Manifest**.
     1. In the editor that appears, find _accessTokenAcceptedVersion_ and update the value from null to 2
@@ -159,7 +159,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
     ```    
     3. Click **Save** to commit your changes.
 
-        ![Optional Claims](images/Manifest_Optional_Claims.png)
+        ![Optional Claims](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Manifest_Optional_Claims.png)
 
 ## 4. Add Permissions to Microsoft Graph Azure AD app
 
@@ -194,7 +194,7 @@ In this section, you’ll be adding the necessary Graph API permissions to the a
 
 5. Reach out to your IT admin team to grant consent for the permissions provided. If you’re an admin, click on Grant the admin Consent for ******* 
 
-    ![API Permissions](images/Api_Permissions.PNG)
+    ![API Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Api_Permissions.PNG)
 
 ## 5. Provisioning TEOC Site
 
@@ -203,7 +203,7 @@ To provision the TEOC site and SharePoint lists,
 * Make sure you have cloned the app [repository](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center.git) locally.
 * Open the `Deployment/provisioning` folder to get the latest provisioning files i.e `EOC-Provision.ps1` and `EOC-SiteTemplate.xml`
 
-    ![Provisioning Scripts](images/Provisioning_Scripts.PNG)
+    ![Provisioning Scripts](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Provisioning_Scripts.PNG)
 
 * Run the below command, this will allow you to run **EOC-Provision.ps1** script. By default, the execution policy is restricted. You may change it back to restricted after deployment is completed.
     ```
@@ -230,7 +230,7 @@ Below are the steps you need to perform to provision the TEOC site, 
 
 4. Below is the list of permissions it asks,
 
-    ![PnP Permissions](images/PnP_Permissions.PNG)
+    ![PnP Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/PnP_Permissions.PNG)
 
 5. Only SharePoint related permission **Have full control of all site collections** will be utilized in the script so that the site can be provisioned.
 
@@ -250,7 +250,7 @@ To create the team's package,
     * `"contentUrl": "https://<<appDomain>>/index.html#/tab"`
     * `"websiteUrl": "https://<<appDomain>>/index.html#/tab"`
 
-    ![Manifest Updates](images/Manifest_Placeholders.PNG)
+    ![Manifest Updates](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Manifest_Placeholders.PNG)
 
 1. Update the validDomains and webApplicationInfo details.
 
@@ -270,7 +270,7 @@ To create the team's package,
         } 
      ```
 
-    ![Manifest Updates](images/Manifest_Placeholders_2.PNG)
+    ![Manifest Updates](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Manifest_Placeholders_2.PNG)
 
 1. Create a ZIP package with the manifest.json and resources folder with color.png, and outline.png. The two image files are the icons for your app in Teams.
 
@@ -278,7 +278,7 @@ To create the team's package,
 
     * Make sure that the files are the top level of the ZIP package, with no nested folders. 
     
-    ![Zip Folder Structure](images/Zip_Folder_Structure.PNG)
+    ![Zip Folder Structure](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Zip_Folder_Structure.PNG)
 
   
 ## 7. Install the app in Microsoft Teams
@@ -297,41 +297,41 @@ To create the team's package,
 
 1. Get the latest package file `“eoc-extension.sppkg”` under **EOC-Extensions/sharepoint/ solution** folder.  
 
-    ![Extension Package](images/Extension_Package.PNG)
+    ![Extension Package](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Package.PNG)
 
 1. Below are the steps you need to perform to add **NotifyToTeams** extension in TEOC site.
 
 1. Open SharePoint admin center.
 
-    ![SharePoint Admin Center](images/SharePoint_Admin_Center.PNG)
+    ![SharePoint Admin Center](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_Admin_Center.PNG)
 
 1. Click on **More features** menu item. Locate the Apps section and click the Open button.
 
-    ![SharePoint More Features](images/SharePoint_More_Features.PNG)
+    ![SharePoint More Features](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_More_Features.PNG)
 
 1. Click on **App Catalog** link. 
 
-    ![App Catalog](images/App_Catalog.PNG)
+    ![App Catalog](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Catalog.PNG)
 
 1. Click the Distribute apps for SharePoint link.
 
-    ![Distribute Apps](images/Distribute_Apps.PNG)
+    ![Distribute Apps](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Distribute_Apps.PNG)
 
 1. Click the New option.
 
-    ![PnP Permissions](images/SharePoint_New_App.PNG)
+    ![PnP Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_New_App.PNG)
 
 1. Click the Choose Files button, select the eoc-extension.sppkg file you downloaded or created earlier, and click on OK.
 
-    ![Extension Upload Package](images/Extension_Upload_Package.PNG)
+    ![Extension Upload Package](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Upload_Package.PNG)
 
 1. A confirmation dialog is displayed. Ensure the checkbox for **Make this solution	available to all sites in the organization** is chosen and click Deploy.
 
-    ![Extension Deployment Confirmation](images/Extension_Deployment_Confirmation.PNG) 
+    ![Extension Deployment Confirmation](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Deployment_Confirmation.PNG) 
 
 1. Return to the SharePoint admin center. Under expand the Advanced menu in the left navigation and select API access. Select and approve all pending requests 	associated with eoc-extension.
 
-    ![Extension API Permission](images/Extension_API_Permission.PNG)
+    ![Extension API Permission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_API_Permission.PNG)
 
 # Troubleshooting
 
