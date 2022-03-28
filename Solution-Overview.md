@@ -76,9 +76,9 @@
 
 1. From Dashboard, on click of "Edit" button for an incident, the user will be redirected to Edit Incident form where they will be able to modify details of the incident. All the fields except "Incident Type" and "Start Date & Time" are editable.
 
-    ![TEOC Edit Form](Images/EditForm1.png)
+    ![TEOC Edit Form](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/EditForm1.png)
 
-    ![TEOC Edit Form_Roles](Images/EditForm2.png)
+    ![TEOC Edit Form_Roles](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/EditForm2.png)
 
 2. Below points to note while updating the incident,
     * If the Incident commander is updated, old incident commander is removed from the team and the tag as well.
@@ -92,18 +92,18 @@
     * Navigate to the team and go to "Assessment" Channel.
     * Click on "Ground Assessment" tab.    
     
-    ![TEOC Ground Assessments](Images/AssestmentTab.png)
+    ![TEOC Ground Assessments](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/AssestmentTab.png)
 
 3. When you click on ellipses you will find an option to "Open in SharePoint".
 
-    ![TEOC Open In SharePoint](Images/OpenInSharePoint.png)
+    ![TEOC Open In SharePoint](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/OpenInSharePoint.png)
 
 4. User will be navigated to SharePoint site. From Left navigation users can navigate to "Pages" Library.
 
 5. If user want to share the content already present in any of the page, user can simply select the page and select **Notify to Teams Group** as below.
 
-    ![TEOC NotifyToTeams Button](Images/NotifyToTeams.png)
+    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/NotifyToTeams.png)
 
 6. Once notified to teams group, user will be able to view the content in "Announcements" Channel.
 
-    ![TEOC NotifyToTeams Button](Images/Announcement.png)
+    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/tree/main/Wiki/Images/Announcement.png)
