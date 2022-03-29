@@ -313,6 +313,8 @@ To create the team's package,
 
     ![App Catalog](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Catalog.PNG)
 
+    _If you do not see an app catalog available, use the instructions [here](https://docs.microsoft.com/en-us/sharepoint/use-app-catalog#step-1-create-the-app-catalog-site-collection) to create a new app catalog before continuing._
+
 1. Click the Distribute apps for SharePoint link.
 
     ![Distribute Apps](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Distribute_Apps.PNG)
