@@ -56,7 +56,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
 ## 2. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
 
-    [![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/DeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fgithub.com%2FOfficeDev%2Fmicrosoft-teams-emergency-operations-center%2Ftree%2Fmain%2FDeployment%2Fazuredeploy.json)
+    [![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/DeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-emergency-operations-center%2Fmain%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
