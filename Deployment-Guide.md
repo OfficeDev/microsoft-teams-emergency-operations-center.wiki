@@ -237,6 +237,19 @@ Below are the steps you need to perform to provision the TEOC site, 
 
 5. Only SharePoint related permission **Have full control of all site collections** will be utilized in the script so that the site can be provisioned.
 
+6. Please make sure to grant permissions to users who need to use TEOC application, follow the below steps provide permissions,
+
+    -   Navigate to the URL for the TEOC site as the administrator.
+    -   If you are using the default configuration, this can be found at ***`https://<yourtenant>.sharepoint.com/sites/TEOCSite/`***.
+        - Select site permissions
+        - Advanced permissions settings
+        - Select Grant permissions
+        - Enter in 'Everyone except external users'
+        >Note: In case access has to be given to specific users, enter specific users instead of directly adding 'Everyone except external users' group.
+        - Change permissions to 'TEOC Members [Edit]'
+        - Unselect send an email invitation
+        - Click share
+
 ## 6. Create the Teams app packages
 
 Now we build the teams package to upload the TEOC (Teams Emergency Operations Center) app to the Teams client. TEOC in turn will connect to the SharePoint resources/list to the Tenant deployed. 
