@@ -240,14 +240,26 @@ Below are the steps you need to perform to provision the TEOC site, 
 5. Only SharePoint related permission **Have full control of all site collections** will be utilized in the script so that the site can be provisioned.
 
 6. Please make sure to grant permissions to users who need to use TEOC application, follow the below steps provide permissions,
-
     -   Navigate to the URL for the TEOC site as the administrator.
     -   If you are using the default configuration, this can be found at ***`https://<yourtenant>.sharepoint.com/sites/TEOCSite/`***.
         - Select site permissions
+
+            ![SitePermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SitePermission.PNG)
+
         - Advanced permissions settings
-        - Select Grant permissions
-        - Enter in 'Everyone except external users'
+
+            ![AdvPermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AdvPermission.PNG)
+
+        - Select Grant permissions 
+
+            ![GrantPermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/GrantPermission.PNG)
+
+        - Enter in 'Everyone except external users'        
+
+            ![EveryonePermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Everyone.PNG)
+        
         >Note: In case access has to be given to specific users, enter specific users instead of directly adding 'Everyone except external users' group.
+
         - Change permissions to 'TEOC Members [Edit]'
         - Unselect send an email invitation
         - Click share
