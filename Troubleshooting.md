@@ -44,9 +44,10 @@ Click on the Operation details, check for the error message. If the error messag
 
         ![Deployment Success](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Deployment_Success.png)
 
+
 ## Problems installing the app in Teams
 
-### 1. Missing entry point to upload custom app
+### 1. Missing entrypoint to upload custom app
 
 You don't see the entry points to upload an app, either using the [Store](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#upload-your-package-into-a-team-or-conversation-using-the-store) or using the [Apps tab](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#upload-your-package-into-a-team-using-the-apps-tab).
 
