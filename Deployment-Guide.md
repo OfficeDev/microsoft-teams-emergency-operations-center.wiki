@@ -153,7 +153,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
 
 1. Other fields have pre-populated default values, do not change it unless you want it to be customized depending on the need.
 
-    ![Azure App Deploy](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Deploy.png)
+    ![Azure App Deploy](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Deploy.PNG)
 
 1. Click on **Review+Create**. Post successful validation clicks on Create. The deployment will take around 30 to 40 Minutes. Please wait for the deployment to be completed and then proceed with the below steps. 
 
@@ -357,7 +357,7 @@ To create the team's package,
 
 1. Click the New option.
 
-    ![PnP Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_New_App.PNG)
+    ![PnP Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_New_App.png)
 
 1. Click the Choose Files button, select the eoc-extension.sppkg file you downloaded or created earlier, and click on OK.
 

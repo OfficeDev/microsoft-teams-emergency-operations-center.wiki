@@ -14,7 +14,7 @@
     * Tenant Name – Name of the tenant where the SharePoint site was already provisioned (Ex: Contoso)
     * Tenant Admin Email – Email of tenant admin account (Ex: `abc@contoso.com`)  
  
-  ![Provisioning Scripts](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/UpgradePSScript.PNG)
+  ![Provisioning Scripts](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/UpgradePSScript.png)
 
 ### 2. Add new application setting in the App Service
 
@@ -23,7 +23,7 @@
   2. Click on "New application setting" and add **REACT_APP_SHAREPOINT_SITE_NAME** as the Name and **TEOCSite** as the value and click on OK.
   >Note: If you have already customized the site name during inital deployment, then use that sitename instead of TEOCSite.
 
- ![AppService](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AddAppSetting.PNG)
+ ![AppService](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AddAppSetting.png)
   
 
 ### 3. Sync latest version
