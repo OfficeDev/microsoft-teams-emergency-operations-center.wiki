@@ -6,7 +6,7 @@
 
   2. If you have customized the site name already as mentioned [here](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/wiki/Customizations#site-name-customization), then update the same site name in the Update-EOC-Provision.ps1 script, otherwise skip this step.
 
-      ![SiteURL](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SiteURL.PNG)
+      ![SiteURL](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SiteURL.png)
   
   3. Run the PowerShell script (Update-EOC-Provision.ps1) as an Administrator, script will ask for below inputs,
     
@@ -30,15 +30,15 @@
 
   1.  In Azure portal, navigate to TEOC resource group, open app service and click on deployment center.
 
-![AppService](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Update1.PNG)
+![AppService](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Update1.png)
 
   2.  Click on sync.
 
-![Sync](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Update2.PNG)
+![Sync](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Update2.png)
 
   3.  Wait until you see status as success for sync.
 
-![SyncLog](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Update3.PNG)
+![SyncLog](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Update3.png)
 
 ### 4. Update version
 

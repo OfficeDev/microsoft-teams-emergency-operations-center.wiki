@@ -34,7 +34,7 @@ To provision the SharePoint site and lists for the TEOC app,
 * Clone the TEOC [repository](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center.git) locally.
 * Open the `Deployment/provisioning` folder to get the latest provisioning files i.e `EOC-Provision.ps1` and `EOC-SiteTemplate.xml`
 
-    ![Provisioning Scripts](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Provisioning_Scripts.PNG)
+    ![Provisioning Scripts](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Provisioning_Scripts.png)
 
 >Note: Run below commands with Windows Powershell as Administrator
 
@@ -68,7 +68,7 @@ Below are the steps you need to perform to provision the TEOC site, 
 
 4. Below is the list of permissions it asks,
 
-    ![PnP Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/PnP_Permissions.PNG)
+    ![PnP Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/PnP_Permissions.png)
 
 5. Only SharePoint related permission **Have full control of all site collections** will be utilized in the script so that the site can be provisioned.
 
@@ -77,19 +77,19 @@ Below are the steps you need to perform to provision the TEOC site, 
     -   If you are using the default configuration, this can be found at _`https://<yourtenant>.sharepoint.com/sites/<SiteName>/`_.
         - Select site permissions
 
-            ![SitePermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SitePermission.PNG)
+            ![SitePermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SitePermission.png)
 
         - Advanced permissions settings
 
-            ![AdvPermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AdvPermission.PNG)
+            ![AdvPermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AdvPermission.png)
 
         - Select Grant permissions 
 
-            ![GrantPermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/GrantPermission.PNG)
+            ![GrantPermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/GrantPermission.png)
 
         - Enter in 'Everyone except external users'        
 
-            ![EveryonePermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Everyone.PNG)
+            ![EveryonePermission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Everyone.png)
         
         >Note: In case access has to be given to specific users, enter specific users instead of directly adding 'Everyone except external users' group.
 
@@ -153,7 +153,7 @@ You need to first create a new Azure AD Application to secure API permissions. R
 
 1. Other fields have pre-populated default values, do not change it unless you want it to be customized depending on the need.
 
-    ![Azure App Deploy](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Deploy.PNG)
+    ![Azure App Deploy](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Deploy.png)
 
 1. Click on **Review+Create**. Post successful validation clicks on Create. The deployment will take around 30 to 40 Minutes. Please wait for the deployment to be completed and then proceed with the below steps. 
 
@@ -268,7 +268,7 @@ In this section, you’ll be adding the necessary Graph API permissions to the a
 
 5. Reach out to your IT admin team to grant consent for the permissions provided. If you’re an admin, click on Grant the admin Consent for ******* 
 
-    ![API Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Api_Permissions.PNG)
+    ![API Permissions](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Api_Permissions.png)
 
 ## 6. Create the Teams app packages
 
@@ -286,7 +286,7 @@ To create the team's package,
     * `"contentUrl": "https://<<appDomain>>/index.html#/tab"`
     * `"websiteUrl": "https://<<appDomain>>/index.html#/tab"`
 
-    ![Manifest Updates](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Manifest_Placeholders.PNG)
+    ![Manifest Updates](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Manifest_Placeholders.png)
 
 1. Update the validDomains and webApplicationInfo details.
 
@@ -306,7 +306,7 @@ To create the team's package,
         } 
      ```
 
-    ![Manifest Updates](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Manifest_Placeholders_2.PNG)
+    ![Manifest Updates](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Manifest_Placeholders_2.png)
 
 1. Create a ZIP package with the manifest.json and resources folder with color.png, and outline.png. The two image files are the icons for your app in Teams.
 
@@ -314,7 +314,7 @@ To create the team's package,
 
     * Make sure that the files are the top level of the ZIP package, with no nested folders. 
     
-    ![Zip Folder Structure](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Zip_Folder_Structure.PNG)
+    ![Zip Folder Structure](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Zip_Folder_Structure.png)
 
   
 ## 7. Install the app in Microsoft Teams
@@ -333,27 +333,27 @@ To create the team's package,
 
 1. Get the latest package file `“eoc-extension.sppkg”` under **EOC-Extensions/sharepoint/ solution** folder.  
 
-    ![Extension Package](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Package.PNG)
+    ![Extension Package](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Package.png)
 
 1. Below are the steps you need to perform to add **NotifyToTeams** extension in TEOC site.
 
 1. Open SharePoint admin center.
 
-    ![SharePoint Admin Center](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_Admin_Center.PNG)
+    ![SharePoint Admin Center](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_Admin_Center.png)
 
 1. Click on **More features** menu item. Locate the Apps section and click the Open button.
 
-    ![SharePoint More Features](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_More_Features.PNG)
+    ![SharePoint More Features](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/SharePoint_More_Features.png)
 
 1. Click on **App Catalog** link. 
 
-    ![App Catalog](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Catalog.PNG)
+    ![App Catalog](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/App_Catalog.png)
 
     _If you do not see an app catalog available, use the instructions [here](https://docs.microsoft.com/en-us/sharepoint/use-app-catalog#step-1-create-the-app-catalog-site-collection) to create a new app catalog before continuing._
 
 1. Click the Distribute apps for SharePoint link.
 
-    ![Distribute Apps](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Distribute_Apps.PNG)
+    ![Distribute Apps](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Distribute_Apps.png)
 
 1. Click the New option.
 
@@ -361,15 +361,15 @@ To create the team's package,
 
 1. Click the Choose Files button, select the eoc-extension.sppkg file you downloaded or created earlier, and click on OK.
 
-    ![Extension Upload Package](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Upload_Package.PNG)
+    ![Extension Upload Package](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Upload_Package.png)
 
 1. A confirmation dialog is displayed. Ensure the checkbox for **Make this solution	available to all sites in the organization** is chosen and click Deploy.
 
-    ![Extension Deployment Confirmation](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Deployment_Confirmation.PNG) 
+    ![Extension Deployment Confirmation](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_Deployment_Confirmation.png) 
 
 1. Return to the SharePoint admin center. Under expand the Advanced menu in the left navigation and select API access. Select and approve all pending requests 	associated with eoc-extension.
 
-    ![Extension API Permission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_API_Permission.PNG)
+    ![Extension API Permission](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Extension_API_Permission.png)
 
 # Troubleshooting
 

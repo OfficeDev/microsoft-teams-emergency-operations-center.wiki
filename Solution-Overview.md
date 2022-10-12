@@ -47,11 +47,11 @@
 
 2. All the fields mentioned in the section "Incident Form Details" are mandatory to create in incident.
 
-    ![TEOC Create New Incident Form](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/CreateIncidentForm1.PNG)
+    ![TEOC Create New Incident Form](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/CreateIncidentForm1.png)
 
 3. "Role Assignment" is an optional section to add users to the incident in additional roles.
 
-    ![TEOC Role Assignment](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/RoleAssignment.PNG)
+    ![TEOC Role Assignment](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/RoleAssignment.png)
 
 4. From Assign Additional Roles dropdown, user will be able to select roles which are present by default in the system and user will be able to add users who will be performing that role in the incident. 
 
@@ -65,7 +65,7 @@
 
 7. A new role can be added by selecting "New Role" option from the "Assign Additional Roles" dropdown, providing "Role Name" and clicking on "Create Role" button.
 
-    ![TEOC Add New Role](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/CreateNewRole.PNG)
+    ![TEOC Add New Role](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/CreateNewRole.png)
 
 8. On click of "Create New Incident", incident will be created, and user will be redirected to dashboard where newly added incident and details will be present. 
 
@@ -120,18 +120,18 @@ If there are any changes to the Roles, _View_ link will be available on the Role
     * Navigate to the team and go to "Assessment" Channel.
     * Click on "Ground Assessment" tab.    
     
-    ![TEOC Ground Assessments](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AssestmentTab.PNG)
+    ![TEOC Ground Assessments](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AssestmentTab.png)
 
 3. When you click on ellipses you will find an option to "Open in SharePoint".
 
-    ![TEOC Open In SharePoint](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/OpenInSharePoint.PNG)
+    ![TEOC Open In SharePoint](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/OpenInSharePoint.png)
 
 4. User will be navigated to SharePoint site. From Left navigation users can navigate to "Pages" Library.
 
 5. If user want to share the content already present in any of the page, user can simply select the page and select **Notify to Teams Group** as below.
 
-    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/NotifyToTeams.PNG)
+    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/NotifyToTeams.png)
 
 6. Once notified to teams group, user will be able to view the content in "Announcements" Channel.
 
-    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Announcement.PNG)
+    ![TEOC NotifyToTeams Button](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Announcement.png)
