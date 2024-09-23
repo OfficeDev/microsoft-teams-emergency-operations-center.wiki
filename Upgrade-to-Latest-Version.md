@@ -1,4 +1,4 @@
-## Upgrade to v3.1  
+## Upgrade to v3.2  
 
 ### 1. Modify the column type of "Location" ( **This step is applicable only if you upgrade the app from 2.0 or older ** )
 
@@ -45,7 +45,7 @@
 
  ![AppService](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/AddAppSetting.png)
   
-### 5. Add new application setting **GENERATE_SOURCEMAP** in the App Service
+### 5. Add new application setting **GENERATE_SOURCEMAP** in the App Service ( **This step is applicable only if you upgrade the app from 3.0 or older ** )
 
   1. In Azure portal, navigate to TEOC resource group, open app service and click on Configuration.
 
@@ -201,8 +201,3 @@ In this section, you’ll be adding the Office 365 Exchange Online API permissio
 1. Once you accept the permissions, app will load, and "Dashboard" will appear.
 
     ![TEOC Dashboard](https://github.com/OfficeDev/microsoft-teams-emergency-operations-center/blob/main/Wiki/Images/Dashboard.png)
-
-
-
-
-
